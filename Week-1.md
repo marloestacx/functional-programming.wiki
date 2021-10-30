@@ -11,6 +11,7 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 
 Ook heb ik nog gekeken of ik de data weer in een array kon krijgen zoals het er eerst uit zag, dat is nog niet helemaal gelukt en hier ga ik volgende week mee verder.
 
+<img src="Images/Screenshot.png">
 
 `  function removeCapitals(data) {
     //Data omzetten naar string
