@@ -15,18 +15,19 @@ Ook heb ik nog gekeken of ik de data weer in een array kon krijgen zoals het er 
 
 
 ```javascript
-    function removeCapitals(data) {`
-    `//Data omzetten naar string`
-    `data = JSON.stringify(data)`
-    `if(typeof data === 'string') `
-    `{`
-      `data = data.toLowerCase();`
-      `console.log(data.split("{"));`
-      `return data;`
-    `} `
-    `else `
-    `{`
-      `return data;`
-    `}`
-  `}
+  function removeCapitals(data) {
+    //Data omzetten naar string
+    data = JSON.stringify(data)
+    if(typeof data === 'string') 
+    {
+      data = data.toLowerCase();
+      console.log(data.split("{"));
+      return data;
+    } 
+    else 
+    {
+      return data;
+    }
+  }
+
 ```
