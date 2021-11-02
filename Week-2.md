@@ -26,3 +26,28 @@ async function geSongsFromAPI() {
 
 ## Dinsdag
 Op dinsdag kregen we een gastles van .... over API's en async. Hierna ben ik verder gegaan aan het tonen van alleen de song titels van de API in de console. 
+
+Een loop gaat nu door alle liedjes heen en stopt de song titels in een array.
+
+```js
+let allSongs = [];
+
+async function geSongsFromAPI() {
+    const response =  await fetching;
+    //response omzetten naar json
+    const songTitle = await response.json();
+    const songs = songTitle.response.songs
+
+    //loop door song titels heen en zet deze in een array
+    for (let i=0; i < songs.length; i++){
+      allSongs.push(songs[i].title);
+    }   
+
+    return songs;  
+  }
+
+  //wanneer klaar met functie dan dit
+  geSongsFromAPI().then( songs => {
+  console.log(allSongs.sort());
+})
+```
