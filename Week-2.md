@@ -1,6 +1,8 @@
 ## Maandag
 Op maandag heb ik een API gezocht en deze ingeladen in mijn project. Eerst zat ik te kijken naar de film API maar liep daarbij vast doordat je je moest aanmelden voor de website en het vervolgens als nog niet echt werkte. Toen ben ik overgestapt op de Genius API. 
 
+Morgen ga ik verder met het tonen van alleen de song titels.
+
 ```js
 const fetching = fetch("https://genius.p.rapidapi.com/artists/1177/songs?sort=popularity", {
 	"method": "GET",
