@@ -53,3 +53,27 @@ async function geSongsFromAPI() {
   console.log(allSongs.sort());
 })
 ```
+
+## Woensdag
+Vandaag ben ik verder gegaan met het opschonen van de data. Ik heb geprobeerd deze data vanuit de string terug in een array te krijgen maar dit kwam er niet mooi uit zien zien. Hierom heb ik besloten de hele functie om te gooien en het op een andere manier te proberen. Ik ben een einde gekomen en hoop het morgen nog mooi in een tabel te krijgen.
+
+```js
+function toLowercase(data) {
+// loop door de data heen
+    for (let i = 0; i < data.length; i++) {
+           const dataItem = data[i];
+          // loop door alle objecten heen
+           for (let j = 0; j < Object.entries(dataItem).length; j++) {
+             dataItemVariable = Object.entries(dataItem)[j];
+            // vervang vage tekekens en zet alle waardes om naar kleine letters
+             dataItemVariable[1] = dataItemVariable[1].toString().replace(/[^a-zA-Z0-9 .-/]/g, '').toLowerCase();
+             Object.entries(dataItem)[j] = dataItemVariable;
+           }
+           console.log(dataItemVariable)
+           data[i] = dataItem;
+
+    }
+    return data
+
+}
+```
