@@ -82,7 +82,7 @@ Op donderdag heb ik van Roel peer feedback gekregen op mijn code en wiki. Daarna
 
 Uiteindelijk kreeg ik alleen alle vragen en antwoorden onder elkaar in een tabel. Wel heb ik nog geprobeerd deze te scheiden door ze eerst in een placeholder te plaatsen maar daardoor werd het uiteindelijke resultaat alleen maar onduidelijker.
 
-
+<img src="Images/Screenshot2.png">
 
 ```js
 function toLowercase(data) {
