@@ -80,9 +80,14 @@ function toLowercase(data) {
 ## Donderdag
 Op donderdag heb ik van Roel peer feedback gekregen op mijn code en wiki. Daarna heb ik de laatste aanpassingen gedaan aan mijn repo en wiki en ben ik verder gegaan met mijn code.
 
-Uiteindelijk kreeg ik alleen alle vragen en antwoorden onder elkaar in een tabel. Wel heb ik nog geprobeerd deze te scheiden door ze eerst in een placeholder te plaatsen maar daardoor werd het uiteindelijke resultaat alleen maar onduidelijker.
+Uiteindelijk kreeg ik alleen alle vragen en antwoorden onder elkaar in een tabel. 
+<img src="Images/screenshot4.png">
 
-<img src="Images/Screenshot2.png">
+
+Wel heb ik nog geprobeerd deze te scheiden door ze eerst in een placeholder te plaatsen maar daardoor werd het uiteindelijke resultaat alleen maar onduidelijker.
+
+<img src="Images/screenshot2.JPG">
+<img src="Images/screenshot3.JPG">
 
 ```js
 function toLowercase(data) {
