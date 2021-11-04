@@ -1,6 +1,6 @@
 ## Project
 * [Concept](https://github.com/marloestacx/bloktech/wiki/concept)
-* [Datasets(https://github.com/marloestacx/bloktech/wiki/datasets)
+* [Datasets](https://github.com/marloestacx/bloktech/wiki/datasets)
 * [Peer review](https://github.com/marloestacx/bloktech/wiki/peer-review)
 
 ## Logboek
