@@ -31,6 +31,8 @@ Op dinsdag kregen we een gastles van Joost Faber over API's en async. Hierna ben
 
 Een loop gaat nu door alle liedjes heen en stopt de song titels in een array.
 
+<img src="Images/screenshot5.png">
+
 ```js
 let allSongs = [];
 
