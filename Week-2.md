@@ -77,3 +77,31 @@ function toLowercase(data) {
 
 }
 ```
+## Donderdag
+Op donderdag heb ik van Roel peer feedback gekregen op mijn code en wiki. Daarna heb ik de laatste aanpassingen gedaan aan mijn repo en wiki en ben ik verder gegaan met mijn code.
+
+Uiteindelijk kreeg ik alleen alle vragen en antwoorden onder elkaar in een tabel. Wel heb ik nog geprobeerd deze te scheiden door ze eerst in een placeholder te plaatsen maar daardoor werd het uiteindelijke resultaat alleen maar onduidelijker.
+
+
+
+```js
+function toLowercase(data) {
+// loop door de data heen
+    data.forEach(data => {
+     
+          // loop door alle objecten heen
+           for (let j = 0; j < Object.entries(data).length; j++) {
+             dataItemVariable = Object.entries(data)[j];
+            // vervang vage tekekens en zet alle waardes om naar kleine letters
+             dataItemVariable[1] = dataItemVariable[1].toString().replace(/[^a-zA-Z0-9 .-/]/g, '').toLowerCase();
+            //push vragen naar placeholder
+            vragenHolder.push(dataItemVariable);
+           }
+           //push vragen in array
+           newData.push(vragenHolder);
+    });
+    console.log(newData);
+    return newData
+
+}
+```
