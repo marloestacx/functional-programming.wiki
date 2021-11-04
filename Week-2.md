@@ -27,7 +27,7 @@ async function geSongsFromAPI() {
 ```
 
 ## Dinsdag
-Op dinsdag kregen we een gastles van .... over API's en async. Hierna ben ik verder gegaan aan het tonen van alleen de song titels van de API in de console. 
+Op dinsdag kregen we een gastles van Joost Faber over API's en async. Hierna ben ik verder gegaan aan het tonen van alleen de song titels van de API in de console. 
 
 Een loop gaat nu door alle liedjes heen en stopt de song titels in een array.
 
