@@ -1,1 +1,1 @@
-COncept
+Voor het vak functional programming heb ik data uit een dataset opgehaald en opgeschoond en data uit een API gehaald. 
